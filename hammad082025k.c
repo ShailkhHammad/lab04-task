@@ -57,6 +57,8 @@ int main()
         printf("invalid");
     }
 
+    printf("your cost is: $%.2f\n", cost);
+
     printf("crust: regular(0$), thin($1 each), stuffed($2 each)  :(r/t/s) ");
     scanf(" %c",&crust);
     if (crust == 't'){
@@ -66,6 +68,8 @@ int main()
         cost = cost + quantity * 2;
     }
 
+    printf("your cost is: $%.2f\n", cost);
+
     // Ask for extra cheese
     printf("Do you want extra cheese? (Y/N): ");
     scanf(" %c", &extraCheese);
@@ -74,6 +78,8 @@ int main()
         cost += 1.50*quantity;
     }
 
+    printf("your cost is: $%.2f\n", cost);
+
     // Discount between 11 AM and 2 PM
     printf("Enter current time (0-23): ");
     scanf("%d", &time);
@@ -81,6 +87,7 @@ int main()
     if (time >= 11 && time <= 14){
         cost *= 0.90; // Apply 10% discount
     }
+    printf("your cost is: $%.2f\n", cost);
 
     // Ask for student ID
     printf("Do you have a student ID? (Y/N): ");
@@ -89,6 +96,7 @@ int main()
     if (studentID == 'y'){
         cost -= 2.00;
     }
+    printf("your cost is: $%.2f\n", cost);
 
     if (crust == 's' && quantity == 3){
         printf("🎉 You get free garlic bread!\n");
