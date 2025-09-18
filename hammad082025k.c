@@ -99,7 +99,7 @@ int main()
     printf("your cost is: $%.2f\n", cost);
 
     if (crust == 's' && quantity == 3){
-        printf("🎉 You get free garlic bread!\n");
+        printf(" You get free garlic bread!\n");
     }
 
     // Delivery or pickup
@@ -117,4 +117,5 @@ int main()
 
     return 0;
 }
+
 
